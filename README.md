@@ -13,11 +13,6 @@ A split-band de-esser (VST3) that does not color the sound: the audio path only 
 - Live graph of the maximum and current cut, 6-second gain-reduction history, drag the graph to change the frequency.
 - Resizable window. There is also a small hidden surprise.
 
-## Download
-
-Get the latest build from the [Releases](../../releases) page: `NeuroDeEss-VST3-win64-v0.1.0.zip`.
-Unzip it and copy `NeuroDeEss.vst3` to `C:\Program Files\Common Files\VST3\` (administrator rights needed), then rescan plugins in your DAW.
-
 ## Status
 
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
